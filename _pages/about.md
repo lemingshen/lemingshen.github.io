@@ -202,6 +202,7 @@ Please find more information about me in my [CV](/assets/CV.pdf).
 - npj Digital Medicine, 2026.
 - Acta Psychologica Reports, 2026.
 - Knowledge-Based Systems, 2026.
+- Information Processing and Management, 2026.
 
 ## Honors & Awards
 
