@@ -203,6 +203,7 @@ Please find more information about me in my [CV](/assets/CV.pdf).
 - Acta Psychologica Reports, 2026.
 - Knowledge-Based Systems, 2026.
 - Information Processing and Management, 2026.
+- Results in Engineering, 2026.
 
 ## Honors & Awards
 
