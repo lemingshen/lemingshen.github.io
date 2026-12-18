@@ -63,6 +63,8 @@ Please find more information about me in my [CV](/assets/CV.pdf).
 
 - **<font color=blue>[arXiv]</font> Seeing is Not Believing: Breaking the Physical-to-Digital Trust Boundary in Robotics** <br> <u>Leming Shen</u>, Shikai Geng, Yuanqing Zheng, Chris Xiaoxuan Lu <br> [[PDF](https://arxiv.org/abs/2609.08280v1)] [[Video](https://youtu.be/ExeiGqUrnhQ?si=HQDLGpV3Q2nZVQtJ)]
 
+- **<font color=blue>[arXiv]</font> AutoDP: Automating Model Deployment on Heterogeneous Embedded Devices** <br> <u>Leming Shen</u>, Qiang Yang, Xinyu Huang, Zijing Ma, Yuanqing Zheng <br> [[PDF](https://arxiv.org/abs/2612.27689)]
+
 - **<font color=blue>[arXiv]</font> A Self-Exploring and Self-Evolving Paradigm for Adaptive Edge AI Development** <br> <u>Leming Shen</u>, Qiang Yang, Xinyu Huang, Zijing Ma, Yuanqing Zheng, Chris Xiaoxuan Lu <br> [[PDF](https://arxiv.org/abs/2611.01377)]
 
 - **<font color=blue>[arXiv]</font> AgentDP: Towards Automated Model Deployment for Heterogeneous Embedded AI Applications** <br> <u>Leming Shen</u>, Qiang Yang, Xinyu Huang, Zijing Ma, Yuanqing Zheng <br> [[PDF](https://arxiv.org/abs/2610.30760)]
